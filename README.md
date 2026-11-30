@@ -130,7 +130,7 @@ O agrupamento por país permitiu comparar o faturamento acumulado em cada mercad
 
 <div align="center">
 
-<img src="imagens/faturamento_por_pais.svg" alt="Gráfico de faturamento por país" width="720">
+<img src="C:\Users\Mateu\Downloads\imagens\faturamento_por_pais.svg" alt="Gráfico de faturamento por país" width="720">
 
 <sub>Faturamento acumulado por país — Sales Dataset</sub>
 
