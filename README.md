@@ -1,4 +1,6 @@
+Aqui está o README completo atualizado. A imagem aparece na seção **Faturamento por país**. Também deixei os arquivos juntos em [README.md](C:/Users/Mateu/Documents/Codex/2026-11-30/c-users-mateu-downloads-faturamento-por/outputs/README.md) e [images/faturamento_por_pais.svg](C:/Users/Mateu/Documents/Codex/2026-11-30/c-users-mateu-downloads-faturamento-por/outputs/images/faturamento_por_pais.svg).
 
+~~~markdown
 <div align="center">
 
 # 📊 SALES DATA ANALYSIS
@@ -131,7 +133,7 @@ O agrupamento por país permitiu comparar o faturamento acumulado em cada mercad
 
 <div align="center">
 
-![Faturamento por país]("C:\Users\Mateu\Downloads\faturamento_por_pais.svg")
+<img src="images/faturamento_por_pais.svg" alt="Gráfico de faturamento por país" width="720">
 
 <sub>Faturamento acumulado por país — Sales Dataset</sub>
 
@@ -240,3 +242,4 @@ Desenvolvido para praticar Python, Pandas e os fundamentos de Análise Explorat�
 **Exploring data. Finding patterns. Building knowledge.**
 
 </div>
+~~~
