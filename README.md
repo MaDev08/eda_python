@@ -196,7 +196,7 @@ Algumas possibilidades para evoluir o projeto:
 ### 1. Clone o repositório
 
 ```bash
-git clone <URL_DO_REPOSITORIO>
+git clone https://github.com/MaDev08/eda_python.git
 ```
 
 ### 2. Instale as dependências
