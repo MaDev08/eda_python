@@ -1,6 +1,3 @@
-Aqui está o README completo atualizado. A imagem aparece na seção **Faturamento por país**. Também deixei os arquivos juntos em [README.md](C:/Users/Mateu/Documents/Codex/2026-11-30/c-users-mateu-downloads-faturamento-por/outputs/README.md) e [images/faturamento_por_pais.svg](C:/Users/Mateu/Documents/Codex/2026-11-30/c-users-mateu-downloads-faturamento-por/outputs/images/faturamento_por_pais.svg).
-
-~~~markdown
 <div align="center">
 
 # 📊 SALES DATA ANALYSIS
@@ -242,4 +239,3 @@ Desenvolvido para praticar Python, Pandas e os fundamentos de Análise Explorat�
 **Exploring data. Finding patterns. Building knowledge.**
 
 </div>
-~~~
